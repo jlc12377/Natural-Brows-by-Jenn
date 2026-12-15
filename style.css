@@ -547,3 +547,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .shot img { aspect-ratio: auto; object-fit: contain; }
 .shots { align-items: start; }
 .pair img { object-position: 50% 12%; }
+.pair.faces img { aspect-ratio: 3 / 5; object-position: center 36%; }
+.work-grid img.face { object-position: center 22%; }
+.diagram img.face { object-position: center 18%; }
+.svc-photo img.face { object-position: center 28%; }
