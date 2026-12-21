@@ -1,8 +1,27 @@
 {
-  "cleanUrls": true,
-  "trailingSlash": false,
+  "cleanUrls": false,
   "redirects": [
     { "source": "/404", "destination": "/__missing", "permanent": false },
     { "source": "/thinning-gray-overplucked-brows", "destination": "/thinning-overplucked-brows", "permanent": true }
+  ],
+  "routes": [
+    {
+      "src": "^/(?:(.+)/)?index(?:\\.html)?/?$",
+      "headers": { "Location": "/$1" },
+      "status": 308
+    },
+    {
+      "src": "^/(?!google3cea0ab6bbfbabef\\.html/?$)(.*)\\.html/?$",
+      "headers": { "Location": "/$1" },
+      "status": 308
+    },
+    {
+      "src": "^/(.*)/$",
+      "headers": { "Location": "/$1" },
+      "status": 308
+    }
+  ],
+  "rewrites": [
+    { "source": "/:path((?!.*\\.).*)", "destination": "/:path.html" }
   ]
 }
