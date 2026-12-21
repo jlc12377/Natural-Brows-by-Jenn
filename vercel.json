@@ -11,7 +11,7 @@
       "status": 308
     },
     {
-      "src": "^/(?!google3cea0ab6bbfbabef\\.html/?$)(.*)\\.html/?$",
+      "src": "^/(?!(?:google3cea0ab6bbfbabef|google03dc7b96a49873a7)\\.html/?$)(.*)\\.html/?$",
       "headers": { "Location": "/$1" },
       "status": 308
     },
